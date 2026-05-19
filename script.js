@@ -230,7 +230,7 @@ let uploadedFiles = {
 const EMAILJS_PUBLIC_KEY = "u89DyWJRb9_djlq9b";
 const EMAILJS_SERVICE_ID = "service_cbbzus7";
 const EMAILJS_TEMPLATE_ID = "template_gkzwira";
-const ADMIN_EMAIL = "baniyamayur66@gmail.com";
+const ADMIN_EMAIL = "abhishekmendhule8@gmail.com";
 
 if (typeof emailjs !== "undefined") {
   emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
